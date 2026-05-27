@@ -23,7 +23,7 @@ public class Usuario {
 	private String foto;
 	private String tipo;
 	private String senha;
-
+	
 	@OneToMany(mappedBy = "usuario", cascade = CascadeType.REMOVE)
 	@JsonIgnoreProperties("usuario")
 	private List<Postagem> postagem;
@@ -83,4 +83,6 @@ public class Usuario {
 	public void setPostagem(List<Postagem> postagem) {
 		this.postagem = postagem;
 	}
+
+	
 }
